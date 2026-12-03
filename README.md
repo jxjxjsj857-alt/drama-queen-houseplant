@@ -1,7 +1,8 @@
 # Drama Queen Houseplant
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
-[![make.fun](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun · u-adzinsyariif-drama-queen-houseplant-8e43dba3](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/jxjxjsj857-alt/drama-queen-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/jxjxjsj857-alt/drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 Entry for the [Drama Queen Houseplant](https://make.fun/c/u-adzinsyariif-drama-queen-houseplant-8e43dba3) bounty on make.fun.
 
